@@ -11,7 +11,7 @@
 //!
 //! ```toml
 //! [dependencies]
-//! winproxy = "0.7"
+//! winproxy = "0.8"
 //! ```
 //!
 //! ## Example
