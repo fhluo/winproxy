@@ -14,7 +14,7 @@ bump version:
   }
 
   print $"(ansi light_gray)Syncing version to ($ver)...(ansi reset)"
-  just sync-version $ver
+  just version sync $ver
 
   print $"(ansi light_gray)Committing...(ansi reset)"
   git add winproxy/Cargo.toml winproxy-cli/Cargo.toml Cargo.lock winproxy/src/lib.rs README.md README.zh-Hans.md
