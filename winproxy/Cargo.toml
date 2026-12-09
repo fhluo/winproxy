@@ -2,7 +2,7 @@
 name = "winproxy"
 version = "0.7.6"
 edition = "2024"
-rust-version = "1.85"
+rust-version = "1.88"
 description = "Change Windows system proxy settings"
 categories = ["os::windows-apis"]
 keywords = ["windows", "proxy"]
