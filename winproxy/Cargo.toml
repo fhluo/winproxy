@@ -21,5 +21,5 @@ byteorder = "1.5"
 thiserror = "2.0"
 
 [target.'cfg(windows)'.dependencies]
-windows-registry = "0.100"
-windows-result = "0.100"
+windows-registry = "0.101"
+windows-result = "0.101"
